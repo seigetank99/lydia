@@ -51,7 +51,7 @@ function statusLabel(status) {
 function statusBadgeClass(status) {
   const normalized = String(status || '').toLowerCase()
   if (normalized === 'paid' || normalized === 'completed') {
-    return 'border border-emerald-200 bg-emerald-50 text-emerald-700'
+    return 'border border-cedar/15 bg-cedar/5 text-cedar'
   }
   if (normalized === 'overdue') {
     return 'border border-rose-200 bg-rose-50 text-rose-700'
@@ -394,7 +394,7 @@ export default function ClientPortalDashboard() {
       <section className="rounded-[28px] border border-stone-200 bg-gradient-to-br from-white via-slate-50 to-stone-100 p-6 shadow-sm sm:p-8">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
           <div>
-            <div className="inline-flex min-h-9 items-center rounded-full border border-emerald-200 bg-emerald-50 px-3 text-xs font-medium uppercase tracking-[0.18em] text-emerald-700">
+            <div className="inline-flex min-h-9 items-center rounded-full border border-cedar/15 bg-cedar/5 px-3 text-xs font-medium uppercase tracking-[0.18em] text-cedar">
               Secure client portal
             </div>
             <h1 className="mt-4 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">Welcome to your lydia.partners dashboard</h1>
@@ -492,7 +492,7 @@ export default function ClientPortalDashboard() {
                 </button>
               </div>
             </form>
-            {uploadSuccess ? <p className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-700">{uploadSuccess}</p> : null}
+            {uploadSuccess ? <p className="mt-4 rounded-xl border border-cedar/15 bg-cedar/5 px-4 py-3 text-sm text-cedar">{uploadSuccess}</p> : null}
             {uploadError ? <p className="mt-4 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-700">{uploadError}</p> : null}
           </SectionCard>
 
