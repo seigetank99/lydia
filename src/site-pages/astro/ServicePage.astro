@@ -8,18 +8,18 @@ import ServiceDetailsSection from '../../components/astro/ServiceDetailsSection.
 const { service } = Astro.props
 ---
 
-<PageShell active="services">
+<PageShell active={service.slug === 'nj-film-credits' ? service.slug : 'services'}>
   <section class="mx-auto grid max-w-7xl items-center gap-12 px-8 pb-16 pt-8 md:grid-cols-[1fr_0.85fr]">
     <div>
       <a
-        href="/#services"
-        class="mb-8 inline-flex items-center gap-2 text-sm font-medium text-emerald-700 transition hover:text-emerald-900"
+        href="/services"
+        class="mb-8 inline-flex items-center gap-2 text-sm font-medium text-cedar/75 transition hover:text-cedar"
       >
         <span aria-hidden="true">←</span>
         All services
       </a>
 
-      <p class="mb-6 text-xs font-semibold uppercase tracking-[0.35em] text-emerald-700">
+      <p class="mb-6 text-xs font-semibold uppercase tracking-[0.35em] text-cedar/75">
         lydia.partners Core Service
       </p>
 
@@ -32,10 +32,10 @@ const { service } = Astro.props
       </p>
 
       <div class="mt-8 flex flex-wrap gap-4">
-        <a href="/contact" class="rounded-md bg-emerald-600 px-8 py-4 text-sm font-medium text-white transition hover:bg-emerald-700">
+        <a href="/contact" class="rounded-full bg-cedar px-8 py-4 text-sm font-medium text-sand transition hover:bg-cedar/85">
           Start the Conversation
         </a>
-        <a href="/" class="rounded-md border border-emerald-600 px-8 py-4 text-sm font-medium text-slate-900 transition hover:bg-white">
+        <a href="/" class="rounded-full border border-cedar/25 px-8 py-4 text-sm font-medium text-slate-900 transition hover:bg-white">
           Return Home
         </a>
       </div>
@@ -65,7 +65,7 @@ const { service } = Astro.props
       <div class="grid gap-4">
         {service.outcomes.map((outcome) => (
           <div class="flex items-start gap-4 border-b border-stone-200 pb-4 last:border-b-0">
-            <span class="mt-1 h-5 w-5 flex-none text-emerald-600">✓</span>
+            <span class="mt-1 h-5 w-5 flex-none text-cedar">✓</span>
             <p class="text-base leading-7 text-slate-800">{outcome}</p>
           </div>
         ))}
@@ -95,7 +95,7 @@ const { service } = Astro.props
         Need clarity around {service.title.toLowerCase()}?
       </h2>
 
-      <a href={mailto()} class="inline-flex rounded-md bg-emerald-600 px-10 py-4 text-sm font-medium text-white transition hover:bg-emerald-700">
+      <a href={mailto()} class="inline-flex rounded-full bg-cedar px-10 py-4 text-sm font-medium text-sand transition hover:bg-cedar/85">
         Contact lydia.partners
       </a>
     </div>

@@ -3,6 +3,7 @@ function Header({ active = 'home' }) {
     ['about', 'ABOUT', '/about'],
     ['values', 'OUR VALUES', '/our-values'],
     ['services', 'SERVICES', '/services'],
+    ['nj-film-credits', 'NJ Film Tax Credit', '/services/nj-film-credits'],
   ]
 
   return (
@@ -24,7 +25,7 @@ function Header({ active = 'home' }) {
             lydia.partners
           </a>
 
-          <div className="hidden items-center gap-8 sm:flex">
+          <div className="hidden items-center gap-5 md:flex">
             {links.map(([key, label, href]) => (
               <a
                 key={key}
@@ -50,16 +51,18 @@ function Header({ active = 'home' }) {
             </a>
           </div>
 
-          <details className="relative sm:hidden">
+          <details className="relative md:hidden">
             <summary className="flex list-none items-center gap-2 rounded-full px-3 py-2 marker:content-none">
               <span className="text-xs font-medium uppercase tracking-wider text-cedar/60">MENU</span>
             </summary>
 
             <div className="absolute right-0 top-full mt-3 w-[min(18rem,calc(100vw-2rem))] rounded-2xl border border-cedar/10 bg-sand p-4 shadow-xl">
               <nav className="grid gap-3" aria-label="Mobile navigation">
-                <a href="/about" className="text-sm font-medium text-cedar/75">ABOUT</a>
-                <a href="/our-values" className="text-sm font-medium text-cedar/75">OUR VALUES</a>
-                <a href="/services" className="text-sm font-medium text-cedar/75">SERVICES</a>
+                {links.map(([key, label, href]) => (
+                  <a key={key} href={href} className="text-sm font-medium text-cedar/75 aria-[current=page]:text-cedar" aria-current={active === key ? 'page' : undefined}>
+                    {label}
+                  </a>
+                ))}
                 <a href="/contact" className="mt-2 rounded-full bg-cedar px-4 py-2 text-center text-sm font-medium text-sand">WORK WITH US</a>
               </nav>
             </div>
