@@ -1,4 +1,4 @@
-# Lydia Financial Client Portal Production Handoff
+# lydia.partners Client Portal Production Handoff
 
 Use this checklist before launching the Astro marketing site, client portal, and staff admin portal on Vercel.
 
@@ -15,7 +15,7 @@ PUBLIC_SUPABASE_URL=
 PUBLIC_SUPABASE_ANON_KEY=
 PUBLIC_SUPABASE_STORAGE_BUCKET=lydia-client-documents
 SESSION_COOKIE_NAME=lydia_session
-PUBLIC_SITE_URL=https://www.lydiafinancial.com
+PUBLIC_SITE_URL=https://lydia.partners
 ```
 
 `SUPABASE_SERVICE_ROLE_KEY` is server-side only. Do not expose it through any `PUBLIC_*` variable, client component, browser bundle, chatbot path, or static asset.
@@ -23,7 +23,7 @@ PUBLIC_SITE_URL=https://www.lydiafinancial.com
 Required for the contact form if contact email delivery is enabled:
 
 ```env
-CONTACT_TO=
+CONTACT_TO=help@lydia.partners
 CONTACT_FROM=
 SMTP_HOST=
 SMTP_PORT=587
@@ -145,7 +145,7 @@ Reset behavior:
 Required redirect URLs:
 
 ```text
-https://www.lydiafinancial.com/reset-password
+https://lydia.partners/reset-password
 http://localhost:4321/reset-password
 ```
 
@@ -161,13 +161,13 @@ Admin workflow:
 2. Copy the Stripe `hosted_invoice_url`.
 3. Create or update the billing item in `/admin`.
 4. Client opens `/portal` and clicks Pay Invoice.
-5. Client leaves the Lydia Financial site for the Stripe-hosted payment page.
+5. Client leaves the lydia.partners site for the Stripe-hosted payment page.
 
 Rules:
 
 - No custom credit-card processing.
-- No card entry forms in Lydia Financial.
-- No card details are stored by Lydia Financial.
+- No card entry forms in lydia.partners.
+- No card details are stored by lydia.partners.
 - Billing item records store invoice metadata and hosted links only.
 
 ## 9. Email Notifications
@@ -193,7 +193,7 @@ Notification rules:
 Default subject used for new portal items:
 
 ```text
-New item in your Lydia Financial client portal
+New item in your lydia.partners client portal
 ```
 
 ## 10. Admin Workflow Support

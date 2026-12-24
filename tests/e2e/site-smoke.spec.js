@@ -78,11 +78,11 @@ test.describe('site smoke checks', () => {
 
   test('chatbot is not shown on the imported frontend', async ({ page }) => {
     await page.goto('/')
-    await expect(page.getByRole('button', { name: 'Ask Lydia Financial' })).toHaveCount(0)
+    await expect(page.getByRole('button', { name: 'Ask lydia.partners' })).toHaveCount(0)
 
     for (const path of ['/login', '/staff-login', '/portal', '/admin']) {
       await page.goto(path)
-      await expect(page.getByRole('button', { name: 'Ask Lydia Financial' })).toHaveCount(0)
+      await expect(page.getByRole('button', { name: 'Ask lydia.partners' })).toHaveCount(0)
     }
   })
 
@@ -93,7 +93,7 @@ test.describe('site smoke checks', () => {
       ['/forgot-password', /Reset your portal password/i],
       ['/reset-password', /Choose a new password/i],
       ['/privacy', /Privacy and client confidentiality matter/i],
-      ['/terms', /Terms for using Lydia Financial online services/i],
+      ['/terms', /Terms for using lydia.partners online services/i],
       ['/security', /Practical safeguards for portal workflows/i],
     ]
 
@@ -104,14 +104,14 @@ test.describe('site smoke checks', () => {
     }
 
     await page.goto('/portal')
-    await expect(page.getByRole('heading', { name: /Welcome to your Lydia Financial dashboard/i })).toBeVisible()
+    await expect(page.getByRole('heading', { name: /Welcome to your lydia.partners dashboard/i })).toBeVisible()
     await expect(page.getByText('Client account active')).toHaveCount(0)
     await expect(page.getByRole('button', { name: 'Download' })).toHaveCount(0)
     await expectNoHorizontalOverflow(page)
 
     await page.goto('/admin')
     await expect(page.getByText(/Verifying staff access|Unable to verify staff access|Access denied/i).first()).toBeVisible()
-    await expect(page.getByRole('heading', { name: 'Lydia Financial Admin Portal' })).toHaveCount(0)
+    await expect(page.getByRole('heading', { name: 'lydia.partners Admin Portal' })).toHaveCount(0)
     await expect(page.getByText('Total Clients')).toHaveCount(0)
     await expectNoHorizontalOverflow(page)
   })

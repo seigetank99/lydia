@@ -24,188 +24,188 @@ export function getPageMeta(path) {
   const cleanPath = normalizeRoute(path)
 
   const defaultMeta = {
-    title: 'Lydia Financial - Kingdom Driven Finance, Accounting, Tax',
+    title: 'lydia.partners - Kingdom Driven Finance, Accounting, Tax',
     description:
       'Lydia provides accounting, tax, advisory, payroll, systems support, and business services for values-driven small businesses, families, and founders.',
   }
 
   const exact = {
     '/404': {
-      title: 'Page Not Found | Lydia Financial',
+      title: 'Page Not Found | lydia.partners',
       description:
-        'The page you requested could not be found. Return to Lydia Financial to explore accounting, tax, advisory, payroll, and systems support.',
+        'The page you requested could not be found. Return to lydia.partners to explore accounting, tax, advisory, payroll, and systems support.',
     },
     '/careers': {
-      title: 'Careers | Lydia Financial',
+      title: 'Careers | lydia.partners',
       description:
-        'Explore future opportunities with Lydia Financial across accounting, tax, payroll, advisory, operations, and systems support.',
+        'Explore future opportunities with lydia.partners across accounting, tax, payroll, advisory, operations, and systems support.',
     },
     '/case-studies': {
-      title: 'Client Scenarios | Lydia Financial',
+      title: 'Client Scenarios | lydia.partners',
       description:
-        'Review practical examples of how Lydia Financial helps businesses clean up books, improve payroll and AP workflows, understand cash flow, and prepare for U.S. expansion.',
+        'Review practical examples of how lydia.partners helps businesses clean up books, improve payroll and AP workflows, understand cash flow, and prepare for U.S. expansion.',
     },
     '/faq': {
-      title: 'FAQ | Lydia Financial',
+      title: 'FAQ | lydia.partners',
       description:
-        'Answers to common questions about working with Lydia Financial for accounting, bookkeeping, tax, payroll, advisory, U.S. expansion, and systems support.',
+        'Answers to common questions about working with lydia.partners for accounting, bookkeeping, tax, payroll, advisory, U.S. expansion, and systems support.',
     },
     '/industries': {
-      title: 'Industries | Lydia Financial',
+      title: 'Industries | lydia.partners',
       description:
         'Industry-specific accounting, tax, payroll, advisory, and systems support for restaurants, dental practices, construction, real estate, e-commerce, and more.',
     },
     '/newsletter': {
-      title: 'Newsletter | Lydia Financial',
+      title: 'Newsletter | lydia.partners',
       description:
-        'Subscribe for practical Lydia Financial updates on bookkeeping, tax readiness, payroll, business operations, advisory planning, and financial systems.',
+        'Subscribe for practical lydia.partners updates on bookkeeping, tax readiness, payroll, business operations, advisory planning, and financial systems.',
     },
     '/onboarding': {
-      title: 'Client Onboarding | Lydia Financial',
+      title: 'Client Onboarding | lydia.partners',
       description:
-        'Understand how Lydia Financial organizes onboarding for accounting, bookkeeping, tax, payroll, advisory, documents, systems access, and recurring workflows.',
+        'Understand how lydia.partners organizes onboarding for accounting, bookkeeping, tax, payroll, advisory, documents, systems access, and recurring workflows.',
     },
     '/partners': {
-      title: 'Professional Partners | Lydia Financial',
+      title: 'Professional Partners | lydia.partners',
       description:
-        'Lydia Financial coordinates with attorneys, bankers, insurance advisors, technology vendors, and other professionals around shared client goals.',
+        'lydia.partners coordinates with attorneys, bankers, insurance advisors, technology vendors, and other professionals around shared client goals.',
     },
     '/privacy': {
-      title: 'Privacy Policy | Lydia Financial',
+      title: 'Privacy Policy | lydia.partners',
       description:
-        'Read Lydia Financial privacy information covering website use, inquiry details, client communications, and data handling expectations.',
+        'Read lydia.partners privacy information covering website use, inquiry details, client communications, and data handling expectations.',
     },
     '/referrals': {
-      title: 'Referrals | Lydia Financial',
+      title: 'Referrals | lydia.partners',
       description:
         'Refer a founder, family, operator, or growing business that needs calmer books, stronger systems, tax clarity, and year-round financial guidance.',
     },
     '/service-areas': {
-      title: 'Service Areas | Lydia Financial',
+      title: 'Service Areas | lydia.partners',
       description:
-        'Lydia Financial supports clients locally and remotely across New York, New Jersey, Connecticut, and other appropriate service areas.',
+        'lydia.partners supports clients locally and remotely across New York, New Jersey, Connecticut, and other appropriate service areas.',
     },
     '/terms': {
-      title: 'Terms of Use | Lydia Financial',
+      title: 'Terms of Use | lydia.partners',
       description:
-        'Review Lydia Financial website terms covering informational content, professional advice limitations, website use, and communications.',
+        'Review lydia.partners website terms covering informational content, professional advice limitations, website use, and communications.',
     },
     '/security': {
-      title: 'Security | Lydia Financial',
+      title: 'Security | lydia.partners',
       description:
-        'Review Lydia Financial client portal security practices covering login access, private document storage, signed downloads, and audit activity.',
+        'Review lydia.partners client portal security practices covering login access, private document storage, signed downloads, and audit activity.',
     },
     '/disclaimer': {
-      title: 'Website Disclaimer | Lydia Financial',
+      title: 'Website Disclaimer | lydia.partners',
       description:
-        'Read Lydia Financial disclaimers about informational website content, professional advice limitations, third-party tools, and regulated services.',
+        'Read lydia.partners disclaimers about informational website content, professional advice limitations, third-party tools, and regulated services.',
     },
     '/us-expansion': {
-      title: 'U.S. Expansion Support | Lydia Financial',
+      title: 'U.S. Expansion Support | lydia.partners',
       description:
         'Accounting, payroll, tax-readiness, reporting, and systems setup for founders and businesses entering or growing in the U.S. market.',
     },
     '/who-we-help': {
-      title: 'Who We Help | Lydia Financial',
+      title: 'Who We Help | lydia.partners',
       description:
-        'Lydia Financial supports individuals, families, small business owners, growing teams, U.S. expansion clients, and operators with messy books or advisory needs.',
+        'lydia.partners supports individuals, families, small business owners, growing teams, U.S. expansion clients, and operators with messy books or advisory needs.',
     },
     '/tax-resources': {
-      title: 'Tax Resource Library | Lydia Financial',
+      title: 'Tax Resource Library | lydia.partners',
       description:
         'Tax organizers and planning guides for individuals, families, freelancers, and small business owners.',
     },
     '/client-document-checklist': {
-      title: 'Client Document Checklist | Lydia Financial',
+      title: 'Client Document Checklist | lydia.partners',
       description:
-        'A practical checklist of records to prepare before working with Lydia Financial on bookkeeping, tax, payroll, advisory, or systems support.',
+        'A practical checklist of records to prepare before working with lydia.partners on bookkeeping, tax, payroll, advisory, or systems support.',
     },
     '/compliance-language': {
-      title: 'Compliance Language Checklist | Lydia Financial',
+      title: 'Compliance Language Checklist | lydia.partners',
       description:
         'Internal launch guidance for reviewing CPA, tax, managed IT, wealth, testimonial, and regulated website language.',
     },
     '/practice-areas': {
-      title: 'Practice Areas | Lydia Financial',
+      title: 'Practice Areas | lydia.partners',
       description:
-        'Explore Lydia Financial practice areas for individuals, families, small businesses, bookkeeping cleanup, tax planning, tax notices, monthly accounting, and owner advisory.',
+        'Explore lydia.partners practice areas for individuals, families, small businesses, bookkeeping cleanup, tax planning, tax notices, monthly accounting, and owner advisory.',
     },
     '/business-health-check': {
-      title: 'Business Health Check | Lydia Financial',
+      title: 'Business Health Check | lydia.partners',
       description:
         'A quick self-assessment for small business owners covering bookkeeping, cash flow, payroll, taxes, controls, and systems readiness.',
     },
     '/tax-calendar': {
-      title: 'Tax Calendar | Lydia Financial',
+      title: 'Tax Calendar | lydia.partners',
       description:
         'A practical tax, payroll, estimated tax, sales tax, and year-end planning reminder calendar for individuals and small business owners.',
     },
     '/tax-advice': {
-      title: 'Tax Advice Center | Lydia Financial',
+      title: 'Tax Advice Center | lydia.partners',
       description:
         'Common tax questions for everyday people and small business owners, explained clearly with educational guidance and reminders to seek professional advice.',
     },
     '/start': {
-      title: 'Start Here | Lydia Financial',
+      title: 'Start Here | lydia.partners',
       description:
-        'Choose the Lydia Financial path that best matches your needs, from messy books and payroll to U.S. expansion and systems support.',
+        'Choose the lydia.partners path that best matches your needs, from messy books and payroll to U.S. expansion and systems support.',
     },
     '/': {
-      title: 'Lydia Financial - Kingdom Driven Finance, Accounting, Tax',
+      title: 'lydia.partners - Kingdom Driven Finance, Accounting, Tax',
       description:
         'Lydia provides peace of mind through expert accounting, tax, advisory, payroll, systems support, and business services, guided by Christian values.',
     },
     '/about': {
-      title: 'About — Lydia Financial Advisory',
+      title: 'About — lydia.partners Advisory',
       description:
         'Learn about Lydia, a Christian values-focused accounting and financial advisory firm serving small business entrepreneurs with integrity and care.',
     },
     '/our-values': {
-      title: 'Our Values — Lydia Financial Advisory',
+      title: 'Our Values — lydia.partners Advisory',
       description:
         'Discover the Lydia values that guide our work: Faith-Centered Purpose, Integrity, Wisdom, Stewardship, Excellence, and Compassion.',
     },
     '/services/nj-film-credits': {
-      title: 'NJ Film Tax Credit | Lydia Financial',
+      title: 'NJ Film Tax Credit | lydia.partners',
       description: 'New Jersey film and digital media tax credit advisory, production bookkeeping, crew payroll, NJEDA application support, and independent CPA verification.',
     },
     '/services': {
-      title: 'Services — Lydia Financial Advisory',
+      title: 'Services — lydia.partners Advisory',
       description:
         'Lydia provides accounting, tax preparation, bookkeeping, fractional CFO, and M&A advisory services for small business owners guided by Christian values.',
     },
     '/sectors': {
-      title: 'Sectors We Support | Lydia Financial',
+      title: 'Sectors We Support | lydia.partners',
       description:
-        'Explore the sectors Lydia Financial supports, including home services, health care practices, hospitality, retail, professional services, and mission-driven organizations.',
+        'Explore the sectors lydia.partners supports, including home services, health care practices, hospitality, retail, professional services, and mission-driven organizations.',
     },
     '/resources': {
-      title: 'Resources | Lydia Financial',
+      title: 'Resources | lydia.partners',
       description:
         'Plain-English guides for bookkeeping, tax readiness, payroll, CFO support, systems, and better business operations.',
     },
     '/tools': {
-      title: 'Tools & Checklists | Lydia Financial',
+      title: 'Tools & Checklists | lydia.partners',
       description:
         'Practical checklists for monthly close, payroll onboarding, tax season, managed IT security, and business readiness.',
     },
     '/contact': {
-      title: 'Contact — Lydia Financial Advisory',
+      title: 'Contact — lydia.partners Advisory',
       description:
-        'Get in touch with Lydia Financial. Schedule a consultation for accounting, tax, and financial advisory services.',
+        'Get in touch with lydia.partners. Schedule a consultation for accounting, tax, and financial advisory services.',
     },
     '/thank-you': {
-      title: 'Thank You | Lydia Financial',
+      title: 'Thank You | lydia.partners',
       description:
-        'Thank you for contacting Lydia Financial. Your inquiry has been received and will be reviewed for the next appropriate step.',
+        'Thank you for contacting lydia.partners. Your inquiry has been received and will be reviewed for the next appropriate step.',
     },
     '/pricing': {
-      title: 'Pricing & Engagements | Lydia Financial',
+      title: 'Pricing & Engagements | lydia.partners',
       description:
-        'Explore Lydia Financial engagement types for foundation, growth, and strategic accounting, advisory, and technology support.',
+        'Explore lydia.partners engagement types for foundation, growth, and strategic accounting, advisory, and technology support.',
     },
     '/technology': {
-      title: 'Technology Systems | Lydia Financial',
+      title: 'Technology Systems | lydia.partners',
       description:
         'Technology support for accounting systems, payroll systems, document management, dashboards, cybersecurity basics, and systems workflows.',
     },
@@ -217,7 +217,7 @@ export function getPageMeta(path) {
     const service = serviceBySlug[cleanPath.replace('/services/', '')]
     if (service) {
       return {
-        title: `${service.title} | Lydia Financial`,
+        title: `${service.title} | lydia.partners`,
         description: service.intro || service.description,
       }
     }
@@ -227,7 +227,7 @@ export function getPageMeta(path) {
     const sector = sectorBySlug[cleanPath.replace('/sectors/', '')]
     if (sector) {
       return {
-        title: `${sector.title} | Lydia Financial`,
+        title: `${sector.title} | lydia.partners`,
         description: `Accounting, advisory, payroll, tax, and systems support for ${sector.title.toLowerCase()}.`,
       }
     }
@@ -237,7 +237,7 @@ export function getPageMeta(path) {
     const profile = industryProfileBySlug[cleanPath.replace('/industries/', '')]
     if (profile) {
       return {
-        title: `${profile.title} Accounting & Advisory | Lydia Financial`,
+        title: `${profile.title} Accounting & Advisory | lydia.partners`,
         description: profile.description,
       }
     }
@@ -247,7 +247,7 @@ export function getPageMeta(path) {
     const page = practiceAreaBySlug[cleanPath.replace('/practice-areas/', '')]
     if (page) {
       return {
-        title: `${page.title} | Lydia Financial`,
+        title: `${page.title} | lydia.partners`,
         description: page.description,
       }
     }
@@ -257,7 +257,7 @@ export function getPageMeta(path) {
     const page = taxResourceBySlug[cleanPath.replace('/tax-resources/', '')]
     if (page) {
       return {
-        title: `${page.title} | Lydia Financial`,
+        title: `${page.title} | lydia.partners`,
         description: page.description,
       }
     }
@@ -267,7 +267,7 @@ export function getPageMeta(path) {
     const article = resourceBySlug[cleanPath.replace('/resources/', '')]
     if (article) {
       return {
-        title: `${article.title} | Lydia Financial`,
+        title: `${article.title} | lydia.partners`,
         description: article.description,
       }
     }
@@ -277,7 +277,7 @@ export function getPageMeta(path) {
     const area = serviceAreaBySlug[cleanPath.replace('/service-areas/', '')]
     if (area) {
       return {
-        title: `${area.title} | Lydia Financial`,
+        title: `${area.title} | lydia.partners`,
         description: area.description,
       }
     }
@@ -287,7 +287,7 @@ export function getPageMeta(path) {
     const tool = toolBySlug[cleanPath.replace('/tools/', '')]
     if (tool) {
       return {
-        title: `${tool.title} | Lydia Financial`,
+        title: `${tool.title} | lydia.partners`,
         description: tool.description,
       }
     }
@@ -297,7 +297,7 @@ export function getPageMeta(path) {
     const page = usExpansionBySlug[cleanPath.replace('/us-expansion/', '')]
     if (page) {
       return {
-        title: `${page.title} | Lydia Financial`,
+        title: `${page.title} | lydia.partners`,
         description: page.description,
       }
     }

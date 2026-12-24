@@ -2,12 +2,12 @@ import { siteConfig } from '../lib/seo.js'
 
 export function GET() {
   return new Response(
-    `Lydia Financial
+    `lydia.partners
 
 Primary site: ${siteConfig.domain}
 
 Summary:
-Lydia Financial publishes service pages, sector pages, industry-specific pages, tax resources, operational checklists, pricing information, onboarding guidance, and contact details for accounting, tax, advisory, payroll, U.S. expansion, and systems support.
+lydia.partners publishes service pages, sector pages, industry-specific pages, tax resources, operational checklists, pricing information, onboarding guidance, and contact details for accounting, tax, advisory, payroll, U.S. expansion, and systems support.
 
 High-value sections:
 - /services

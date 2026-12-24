@@ -58,24 +58,24 @@ function HeroVisual({ src, alt }) {
 function FAQSection() {
   const faqs = [
     {
-      q: 'What does Lydia Financial actually do?',
-      a: 'Lydia Financial provides accounting, bookkeeping, tax support, payroll coordination, advisory, U.S. expansion support, and M&A advisory for growing businesses and individuals.',
+      q: 'What does lydia.partners actually do?',
+      a: 'lydia.partners provides accounting, bookkeeping, tax support, payroll coordination, advisory, U.S. expansion support, and M&A advisory for growing businesses and individuals.',
     },
     {
-      q: 'Who is Lydia Financial best for?',
-      a: 'Lydia Financial is designed for founders, operators, families, and business owners who want clearer financial structure, cleaner records, and practical support that grows with them.',
+      q: 'Who is lydia.partners best for?',
+      a: 'lydia.partners is designed for founders, operators, families, and business owners who want clearer financial structure, cleaner records, and practical support that grows with them.',
     },
     {
-      q: 'Can I hire Lydia Financial for one service only?',
+      q: 'Can I hire lydia.partners for one service only?',
       a: 'Yes. Many clients start with one need (for example bookkeeping cleanup or tax support) and expand into a broader relationship over time.',
     },
     {
       q: 'Do you support clients remotely?',
-      a: 'Yes. Lydia Financial can support clients remotely and locally across its primary service areas.',
+      a: 'Yes. lydia.partners can support clients remotely and locally across its primary service areas.',
     },
     {
       q: 'Do you provide legal or investment advice?',
-      a: 'No. Lydia Financial does not provide legal or investment advice unless separately licensed and engaged for specific services.',
+      a: 'No. lydia.partners does not provide legal or investment advice unless separately licensed and engaged for specific services.',
     },
     {
       q: 'How fast can we get started?',

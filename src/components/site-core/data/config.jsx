@@ -1,9 +1,9 @@
 export const siteConfig = {
-  companyName: 'Lydia Financial',
+  companyName: 'lydia.partners',
   legalName: 'Lydia Financial, LLC',
-  email: 'sales@lydiafinancial.com',
+  email: 'help@lydia.partners',
   phone: '+15166461015',
-  domain: (import.meta.env.PUBLIC_SITE_URL || 'https://www.lydiafinancial.com').replace(/\/$/, ''),
+  domain: (import.meta.env.PUBLIC_SITE_URL || 'https://lydia.partners').replace(/\/$/, ''),
   serviceArea: 'New York, New Jersey, Connecticut, and remote clients where appropriate',
   responseTime: '1–2 business days',
 }

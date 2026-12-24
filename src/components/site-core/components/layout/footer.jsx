@@ -6,7 +6,7 @@ function Footer() {
       <div className="mx-auto max-w-5xl px-6">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-4 sm:col-span-2">
-            <span className="font-serif text-3xl text-cedar">Lydia Financial</span>
+            <span className="font-serif text-3xl text-cedar">lydia.partners</span>
             <p className="max-w-[30ch] text-sm text-cedar/55">
               Accounting, tax, and financial advisory services rooted in Christian values. We advance God's kingdom with every client.
             </p>

@@ -21,7 +21,7 @@ function Header({ active = 'home' }) {
             className="font-serif text-2xl font-medium tracking-normal text-cedar sm:text-3xl"
             aria-current={active === 'home' ? 'page' : undefined}
           >
-            Lydia Financial
+            lydia.partners
           </a>
 
           <div className="hidden items-center gap-8 sm:flex">

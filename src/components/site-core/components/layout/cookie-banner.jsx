@@ -7,7 +7,7 @@ function CookieBanner() {
         >
         <div className="grid gap-4 md:grid-cols-[1fr_auto] md:items-center">
           <p className="text-sm leading-6 text-slate-700">
-            Lydia Financial may use basic analytics and cookies to understand site usage and improve the experience.
+            lydia.partners may use basic analytics and cookies to understand site usage and improve the experience.
           </p>
 
           <button

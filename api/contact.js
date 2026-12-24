@@ -145,7 +145,7 @@ export default async function handler(req, res) {
     auth: { user, pass },
   })
 
-  const subject = `New Lydia Financial inquiry: ${service}`
+  const subject = `New lydia.partners inquiry: ${service}`
   const text =
     `Name: ${name}\n` +
     `Email: ${email}\n` +
@@ -169,7 +169,7 @@ export default async function handler(req, res) {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
         body: JSON.stringify({
-          text: `New Lydia Financial inquiry: ${service} from ${name} <${email}>`,
+          text: `New lydia.partners inquiry: ${service} from ${name} <${email}>`,
           ip,
         }),
       }).catch(() => {})

@@ -77,7 +77,7 @@ export async function sendPortalNotification({ clientId, subject, text }) {
 
 export function portalNotificationText(itemType) {
   return [
-    `Lydia Financial added ${itemType} to your client portal.`,
+    `lydia.partners added ${itemType} to your client portal.`,
     '',
     'Please log in to review it.',
     '',

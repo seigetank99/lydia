@@ -202,7 +202,7 @@ export default function PortalDocuments() {
           <div>
             <h2 className="font-serif text-3xl leading-tight text-slate-900">Documents</h2>
             <p className="mt-2 max-w-2xl text-sm leading-7 text-slate-700">
-              Upload records for your Lydia Financial team and access previously submitted files.
+              Upload records for your lydia.partners team and access previously submitted files.
             </p>
           </div>
           <button
