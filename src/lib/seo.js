@@ -218,7 +218,7 @@ export function getPageMeta(path) {
     if (service) {
       return {
         title: `${service.title} | lydia.partners`,
-        description: service.intro || service.description,
+        description: service.description || service.intro,
       }
     }
   }

@@ -80,7 +80,7 @@ export const services = [
   {
     title: 'Spend Management',
     slug: 'spend-management',
-    description: 'Better visibility and control over the money leaving your business.',
+    description: 'Track business expenses, clarify spending approvals, and get better visibility into where your money goes.',
     image: '/images/service-spend-management.png',
     intro:
         'Spend management helps owners understand where money is going, what should be reviewed, and which habits may be quietly hurting margins.',
