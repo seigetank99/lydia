@@ -35,82 +35,44 @@ const proofPoints = [
   ['Values-led service', 'Our counsel is shaped by integrity, stewardship, wisdom, excellence, and respect.'],
 ]
 
-const beforeAfter = [
-  ['Before Lydia', 'Books feel behind, tax season brings pressure, and decisions are made from incomplete numbers.'],
-  ['After Lydia', 'Records are organized, deadlines are visible, and you have a calm financial partner beside you.'],
-]
 ---
 
 <PageShell active="home">
-  <section class="py-20 sm:py-32">
-    <div class="mx-auto max-w-5xl px-6">
-      <div class="max-w-3xl space-y-8">
-        <h1 class="font-bree max-w-[16ch] text-balance text-5xl leading-none tracking-tight text-cedar sm:text-7xl">
-          Kingdom Driven
-          <br />
-          Accounting,
-          <br />
-          Tax,
-          <br />
-          Finance!
+  <section class="py-14 sm:py-20 lg:py-24">
+    <div class="mx-auto grid max-w-5xl items-center gap-10 px-6 md:grid-cols-[1.1fr_1fr]">
+      <div>
+        <p class="mb-5 text-sm font-semibold text-cedar/75">Christ-centered accounting, tax, and advisory</p>
+        <h1 class="max-w-[18ch] text-balance font-serif text-4xl leading-[1.1] tracking-tight text-cedar sm:text-5xl lg:text-6xl">
+          Peace of mind, one spreadsheet at a time.
         </h1>
-        <p class="font-signature max-w-[56ch] text-pretty text-2xl leading-snug text-cedar sm:text-3xl">
-          Financial clarity for you ...one spreadsheet at a time.
+        <p class="mt-6 max-w-[48ch] text-pretty text-base leading-relaxed text-cedar/75 sm:text-lg">
+          Get clear financial records, year-round tax guidance, and practical advice for your business or family.
         </p>
-        <p class="max-w-[56ch] text-pretty text-base leading-relaxed text-cedar/75 sm:text-lg">
-          At Lydia, we provide trustworthy accounting, tax, and advisory services for Christian values-driven small businesses, families, founders, and professionals. Let us handle the complexity behind your finances so you can lead with confidence, purpose, and peace of mind.
-        </p>
-        <div class="flex flex-wrap gap-4">
-          <a href="/contact" class="rounded-full bg-cedar px-6 py-2.5 text-sm font-medium text-sand ring-1 ring-cedar transition-transform active:scale-95">Schedule a Consultation</a>
-          <a href="/services" class="rounded-full bg-cedar/5 px-6 py-2.5 text-sm font-medium text-cedar/80 ring-1 ring-cedar/10 transition-colors hover:bg-cedar/10">Explore Our Services</a>
-        </div>
-        <div class="hidden rounded-xl bg-sand p-6 ring-1 ring-cedar/10 sm:block">
-          <p class="font-serif text-xl italic text-cedar">
-            “Inspired by Lydia of Thyatira, the first-century businesswoman who balanced enterprise, faith, leadership, and generous hospitality.”
-          </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="/contact" class="inline-flex min-h-11 items-center rounded-full bg-cedar px-5 text-sm font-semibold text-sand transition-colors hover:bg-cedar/85">Schedule a Consultation</a>
+          <a href="/services" class="inline-flex min-h-11 items-center rounded-full border border-cedar/25 px-5 text-sm font-semibold text-cedar transition-colors hover:bg-cedar/5">Explore Services</a>
         </div>
       </div>
+      <img
+        src="/images/home-mountain.webp"
+        alt=""
+        width="1000"
+        height="500"
+        fetchpriority="high"
+        class="aspect-[3/2] w-full rounded-2xl object-cover md:aspect-[4/5]"
+      />
     </div>
   </section>
 
-  <section class="border-y border-cedar/10 bg-cedar/5 py-12">
-    <div class="mx-auto max-w-5xl px-6 text-center">
-      <p class="text-pretty mx-auto max-w-[52ch] font-serif text-xl italic leading-relaxed text-cedar">
-        Helping businesses and people honor God through honest, practical, Christ-centered accounting, tax, financial, and business advisory services.
-      </p>
-    </div>
-  </section>
-
-  <section class="py-24 sm:py-32">
+  <section class="border-y border-cedar/10 bg-cedar/5 py-14 sm:py-20">
     <div class="mx-auto max-w-5xl px-6">
-      <div class="grid gap-12 sm:grid-cols-[0.9fr_1.1fr]">
-        <div>
-          <h2 class="max-w-[18ch] font-serif text-3xl leading-tight text-cedar sm:text-4xl">A true financial partner should make leadership feel lighter.</h2>
-          <p class="mt-6 text-pretty text-base leading-relaxed text-cedar/75">
-            At Lydia, we integrate directly with your team to carry the financial weight. Whether you need precise monthly bookkeeping, comprehensive tax strategy, M&A advisory, or the high-level foresight of an executive CFO, we provide a modern, reliable infrastructure built around your goals.
-          </p>
-        </div>
-        <div class="grid gap-5">
-          {beforeAfter.map(([title, description]) => (
-            <article class="rounded-xl bg-sand p-6 ring-1 ring-cedar/10">
-              <h3 class="font-serif text-2xl text-cedar">{title}</h3>
-              <p class="mt-3 text-sm leading-relaxed text-cedar/75">{description}</p>
-            </article>
-          ))}
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="border-y border-cedar/10 bg-cedar/5 py-24 sm:py-32">
-    <div class="mx-auto max-w-5xl px-6">
-      <div class="mb-16 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-        <h2 class="max-w-[20ch] text-balance font-serif text-3xl leading-tight text-cedar sm:text-4xl">Financial care for builders, business owners, and you.</h2>
+      <div class="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <h2 class="max-w-[20ch] text-balance font-serif text-3xl leading-tight text-cedar sm:text-4xl">Accounting, tax, and advisory services</h2>
         <a href="/services" class="text-sm font-medium text-cedar underline underline-offset-4">See all services</a>
       </div>
-      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
         {serviceCards.map(([title, href, icon]) => (
-          <a href={href} class="group relative block rounded-2xl bg-sand p-8 ring-1 ring-cedar/10 transition-transform hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cedar lg:px-5">
+          <a href={href} class="block rounded-xl bg-sand p-5 ring-1 ring-cedar/10 transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cedar lg:px-5">
             <div class="mb-6 flex size-10 items-center justify-center rounded-lg bg-moss/5 text-moss">
               <svg class="size-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d={icon}></path>
@@ -123,9 +85,9 @@ const beforeAfter = [
     </div>
   </section>
 
-  <section class="py-24 sm:py-32">
+  <section class="py-14 sm:py-20">
     <div class="mx-auto max-w-5xl px-6">
-      <h2 class="mb-12 max-w-[22ch] font-serif text-3xl leading-tight text-cedar sm:text-4xl">What clients should feel when they work with Lydia.</h2>
+      <h2 class="mb-8 max-w-[22ch] font-serif text-3xl leading-tight text-cedar sm:text-4xl">How we work</h2>
       <div class="grid gap-8 sm:grid-cols-3">
         {proofPoints.map(([title, description]) => (
           <article class="space-y-3">
@@ -137,9 +99,9 @@ const beforeAfter = [
     </div>
   </section>
 
-  <section class="border-t border-cedar/10 py-24 sm:py-32">
+  <section class="border-t border-cedar/10 py-14 sm:py-20">
     <div class="mx-auto max-w-3xl px-6 text-center">
-      <h2 class="mb-6 font-serif text-4xl leading-tight text-cedar">Ready to experience the relief of a true financial partner?</h2>
+      <h2 class="mb-6 font-serif text-4xl leading-tight text-cedar">Let’s talk about your finances.</h2>
       <p class="mb-10 text-cedar/75">Let’s discuss how Lydia can support your small business, organization, family, or next season of growth.</p>
       <a href="/contact" class="inline-block rounded-full bg-cedar px-8 py-3 text-sm font-medium text-sand ring-1 ring-cedar transition-transform active:scale-95">Schedule a Consultation</a>
     </div>

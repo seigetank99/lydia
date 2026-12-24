@@ -62,7 +62,7 @@ test.describe('site smoke checks', () => {
   test('contact page includes inquiry form and no horizontal overflow', async ({ page }) => {
     await page.goto('/contact')
 
-    await expect(page.getByRole('heading', { name: /Let's start a conversation/i })).toBeVisible()
+    await expect(page.getByRole('heading', { name: 'Send an inquiry' })).toBeVisible()
     await expect(page.getByLabel('First name')).toBeVisible()
     await expectNoHorizontalOverflow(page)
   })
